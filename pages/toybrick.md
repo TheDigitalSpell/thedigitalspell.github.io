@@ -11,7 +11,7 @@ image: assets/images/pages/toybrick.svg
 </a>
 </p>
 
-<p>
+<!-- p>
 <a style="display:block;width:300px" href='http://www.amazon.com/gp/product/B0DFV4TJSC/ref=mas_pm_toy_brick'>
 <img alt='Available at Amazon Appstore' style="padding-bottom: 20px;padding-left: 20px;padding-right: 20px;" src='https://images-na.ssl-images-amazon.com/images/G/01/mobile-apps/devportal2/res/images/amazon-appstore-badge-english-black.png'/>
 </a>
@@ -21,39 +21,39 @@ image: assets/images/pages/toybrick.svg
 <a class="d-none d-sm-block" style="display:block;width:300px" href="{{site.baseurl}}/live/toybrick/index.html" target="_blank">
 <img src="https://freepngimg.com/thumb/play_now_button/25533-4-play-now-button-free-download.png" alt="Play Now Button Free Download from FreePNGImg.com">
 </a>
-</p>
+</p -->
 
-**Welcome to Toy Brick, the ultimate family-friendly 2D brick crafting game that combines fun and education!** Perfect for kids, parents, and educators, Toy Brick offers an engaging way to learn essential skills while having a blast.
+**Welcome to Toy Brick**, a family-friendly 2D block building game where kids assemble guided toy blueprints, create freely in Sandbox mode, and topple their towers with playful 2D physics. Designed for young builders, parents, and educators, Toy Brick turns screen time into calm, hands-on STEM play—encouraging spatial reasoning, color matching, pattern recognition, and fine motor skills.
 
 ### Key Features
 
-**🧑‍🔬 STEM-Focused Creations**  
-Inspire creativity and innovation as kids build their own open-ended creations with easy-to-connect and remove bricks.
+**📐 Blueprint Mode**  
+Follow visual guides to snap toy bricks into animals, vehicles, and more, complete with gentle hints and confetti celebrations as each figure comes to life.
 
-**🔢 Mathematical Foundations**  
-Introduce your child to fundamental math concepts like addition, subtraction, fractions, and Base 10, setting the stage for early math success.
+**🧱 Free Sandbox**  
+Build towers, houses, and original creations on an open canvas with total creative freedom.
 
-**🤔 Think and Solve**  
-Sharpen your child's critical thinking skills with activities that promote sequential thought, problem-solving, and essential cognitive skills.
+**🌍 Earthquake Mode**  
+Shake the scene and watch brick creations tumble with playful 2D physics before starting the next build.
 
-**🚥 Sort and Pattern Adventures**  
-Enhance early problem-solving abilities through fun sorting and patterning activities, encouraging kids to compare, contrast, and investigate.
+**✨ Intuitive Touch Controls**  
+Designed for little hands with magnetic snap-to-grid drag and drop, single-tap brick recoloring, long-press to reposition placed pieces, and easy tray deletion.
 
-**📏 Math Exploration**  
-Teach counting, sorting, patterning, color recognition, spatial reasoning, and early geometry using 8 vibrant colors and 4 customizable stickers.
+**📸 Toy Shelf & Photo Album**  
+Collect and display completed blueprint figures on a personal toy shelf, snap pictures of favorite builds, and save them to the in-game photo album.
 
-**🗣️ Fun for Everyone**  
-Perfect for individual play, small-group activities, and center-based learning sessions, promoting collaborative learning and sharing.
+**👨‍👩‍👧 Safe Family Environment**  
+Includes a built-in Parental Gate to keep settings protected, with no timers and no game-overs for relaxed, self-paced play.
 
 ### Why Choose Toy Brick?
 
-Toy Brick is designed to provide a safe, educational, and entertaining environment for children to explore and learn. With its vibrant graphics, intuitive gameplay, and educational content, Toy Brick is more than just a game—it's a powerful tool for learning and development.
+Toy Brick provides a safe, educational, and entertaining space for children to explore geometry, logic, focus, and creative problem-solving at their own pace. With colorful visuals, cozy audio, and tactile controls, it turns digital building into an engaging, frustration-free experience for solo play or building together.
 
-**Download Toy Brick today and let your child's creativity and intelligence flourish through the magic of play!**
+**Download Toy Brick today and start snapping, coloring, collecting, and toppling one brick at a time!**
 
 ### Game made with
 
-- [Godot Engine 4.3](https://godotengine.org/)
+- [Godot Engine 4](https://godotengine.org/)
 - [Kenney Assets](https://kenney.nl)
 - [Krita](https://krita.org/)
 - [Lucide Icons](https://lucide.dev)
@@ -64,7 +64,7 @@ Toy Brick is designed to provide a safe, educational, and entertaining environme
 <p>
 <div class="youtube-container">
 <iframe width="560" height="315"
-        src="https://www.youtube.com/embed/MoT2_ChXEWw?si=jqFa6-hBt4H0D5l9"
+        src="https://www.youtube.com/embed/k43SwB2sF34?si=T5RhADpgIJRIRXOY"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         allowfullscreen>
 </iframe>
