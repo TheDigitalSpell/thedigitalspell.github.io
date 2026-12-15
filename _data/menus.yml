@@ -22,6 +22,9 @@ topmenu:
     - title: GeoBots
       url: "geobots/"
     
+    - title: The K Factor
+      url: "the-k-factor/"
+    
     - title: Pocket Nativity
       url: "pocketnativity/"
 
