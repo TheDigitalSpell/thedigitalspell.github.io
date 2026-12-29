@@ -6,54 +6,51 @@ comments: false
 noindex: true
 ---
 
-# Privacy Policy for The Digital Spell's Games
+# Privacy Policy for The Digital Spell’s Games
 
-**Effective Date:** January 25th, 2026
+**Effective Date:** December 30, 2026
 
-Thank you for playing *The Digital Spell's* games. Your privacy is important to us, and we are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and protect the information we receive from players of *The Digital Spell's* games.
+Thank you for playing games developed and published by **The Digital Spell** (including *The K Factor: Arcade* and other web or mobile titles). Your privacy matters to us. This Privacy Policy explains what information is processed when you play our games, how third-party platform services are used, and how you can manage or delete your data.
 
-## 1. Information We Collect
+## 1. Information We Collect and Process
 
-*The Digital Spell’s* games generally **do not collect Personal Identifiable Information (PII)** such as your name, email, or physical address.
+**The Digital Spell** does **not** operate its own user-account servers and does **not** directly collect Personal Identifiable Information (PII) such as your real name, email address, phone number, or physical address within our games.
 
-However, to improve the game experience and fix bugs, our apps may collect **anonymous, non-personal usage data**. This includes:
+Depending on the specific game and platform, the following categories of data may be processed:
 
-* **Anonymous Identifiers:** A randomly generated session ID or app instance ID (not linked to your physical identity).
-* **Gameplay Data:** Level completion status, interaction with game elements, and crash reports.
+* **Local Game Data (Stored on Your Device):** Game progress, unlocked cosmetics, settings, and local high scores are saved locally on your device. We do not have access to this data.
+* **Google Play Games Services (Optional, Android Games):** In Android games that offer leaderboards or achievements (such as *The K Factor: Arcade*), you may optionally sign in with Google Play Games Services. When signed in, Google processes your Play Games player identifier/profile, leaderboard scores, and unlocked achievements to provide those features. Signing in is optional, and the game remains playable offline without a Play Games account.
+* **Anonymous Gameplay Analytics (Where Applicable):** Certain titles published by The Digital Spell may use anonymous, non-personal telemetry (such as a random session or app instance ID, level completion events, and crash diagnostics) strictly to fix bugs and improve game balance. We do not store IP addresses or link analytics to your personal identity.
 
-This data is collected solely for internal operations to understand how the game is played and to improve its quality.
+## 2. Third-Party Services
 
-## 2. Third-Party Tools and Services
+Our games are built with **Godot Engine** (which does not collect personal player data on its own) and, depending on the title, may connect to the following runtime third-party services:
 
-*The Digital Spell's* games utilize various third-party tools and assets, all of which are open-source and governed by permissive licenses. Below is a list of the third-party tools and assets used in the development of the games:
+* **Google Play Games Services (Google LLC):** Used on Android for optional sign-in, leaderboards, and achievements. Data handled by Google is governed by the [Google Privacy Policy](https://policies.google.com/privacy).
+* **Google Analytics 4 (Measurement Protocol, Google LLC):** Used only in selected games to measure anonymous gameplay performance and stability without storing personal identifiers. Governed by the [Google Privacy Policy](https://policies.google.com/privacy).
 
-- **Godot Engine:** An open-source game engine used to develop *The Digital Spell's* games. Godot Engine does not collect any personal data from players.
-- **Krita:** An open-source digital painting application used for creating game assets. Krita does not collect any personal data from players.
-- **Kenney Assets:** Free game assets used in *The Digital Spell's* games. These assets are provided under a permissive license and do not involve any data collection.
-- **Lucide Icons:** An open-source icon library used in the games' UI. Lucide does not collect any personal data from players.
-- **OpenGameArt:** A source for free game art, which we used under permissive licenses. No personal data is collected through these assets.
-- **ChatGPT:** Used for generating content and translations within the games. No personal data is shared with or collected by ChatGPT during the games’ operation.
-- **Google Gemini:** Used for generating content and translations within the games. No personal data is shared with or collected by Gemini during the games’ operation.
-- **Google Translate:** Used for translation services in the games. No personal data is shared with or collected by Google Translate during the games’ operation.
-- **Google Analytics 4 (Measurement Protocol):** Used to analyze anonymous gameplay data. We have configured this service to ensure that no personal identifiers (like IP addresses) are stored or linked to user activity.
+Our games do **not** sell your personal data and do **not** share player data with third-party advertising networks for behavioral tracking.
 
-## 3. Data Storage and Security
+## 3. Data Retention, Security, and Deletion
 
-We do not store any Personal Identifiable Information (PII) on our own servers.
+We do not store personal player data on our own servers. All data transmitted by Google Play Games Services or Google Analytics is encrypted in transit using industry-standard protocols (HTTPS/TLS).
 
-The anonymous usage data collected via Google Analytics 4 is stored securely on Google's servers according to their security standards. Access to this anonymous data is restricted to *The Digital Spell* team strictly for development and improvement purposes.
+You are in control of your data and can delete it at any time:
+
+* **Local Data:** Clear the app's storage in your device settings, use the in-game reset option (where available), or uninstall the game.
+* **Google Play Games Data:** You can revoke access or delete your Play Games profile and game activity at any time via the **Google Play Games** app (*Settings → Delete Play Games account & data*) or through your [Google Account settings](https://myaccount.google.com/).
+* **Direct Assistance:** If you have any deletion request or privacy question, contact us at <contact@thedigitalspell.com>.
 
 ## 4. Children’s Privacy
-*The Digital Spell’s* games are designed to be safe for players of all ages, including children under 13. We comply with the Children’s Online Privacy Protection Act (COPPA).
 
-We **do not** knowingly collect Personal Identifiable Information (PII) from children. The only data collected is **non-personal and anonymous** (such as random session IDs and game progress) used exclusively for the support of the internal operations of the game (analytics and functionality). We do not use this data for behavioral advertising or user tracking across other apps.
+We do not knowingly collect Personal Identifiable Information (PII) from children under 13 years of age (or the applicable minimum digital consent age in your jurisdiction, including under GDPR in the European Union).
 
-If you believe we have inadvertently collected personal information from a child, please contact us immediately at <contact@thedigitalspell.com>, and we will delete it.
+Optional online platform features such as Google Play Games Services are subject to Google’s age and parental-control requirements. If you are a parent or guardian and believe that personal information from a child has been inadvertently collected through one of our games, please contact us immediately at <contact@thedigitalspell.com> so we can take prompt action.
 
 ## 5. Changes to This Privacy Policy
 
-We may update this Privacy Policy from time to time, especially if new features or third-party services are added to the games. Any changes will be posted on this page with an updated effective date. We encourage you to review this Privacy Policy periodically to stay informed about how we protect your privacy.
+We may update this Privacy Policy from time to time if new features or third-party services are added to our games. Any updates will be published on this page with a revised Effective Date.
 
 ## 6. Contact Us
 
-If you have any questions or concerns about this Privacy Policy or the practices of *The Digital Spell's* games, please contact us at: <contact@thedigitalspell.com>
+If you have any questions or concerns about this Privacy Policy or our privacy practices, please contact **The Digital Spell** at: <contact@thedigitalspell.com>
